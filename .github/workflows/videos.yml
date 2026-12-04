@@ -1,0 +1,33 @@
+name: Atualizar vídeos da home
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: videos
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ler o feed do canal
+        run: python .github/atualizar_videos.py
+      - name: Salvar se mudou
+        run: |
+          if [ -n "$(git status --porcelain videos.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add videos.json
+            git commit -m "Atualiza vídeos da home"
+            git push
+          fi

@@ -5,61 +5,221 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Notícia Simplificada</title>
 <meta name="description" content="Notícias do Brasil e do mundo explicadas de um jeito simples: o que aconteceu, o que muda para você e o que vem depois.">
+<meta property="og:title" content="Notícia Simplificada">
+<meta property="og:description" content="Notícias de hoje, explicadas de um jeito simples.">
+<meta property="og:image" content="https://noticiasimplificada.github.io/logo.png">
+<meta property="og:url" content="https://noticiasimplificada.github.io/">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css">
 </head>
-<body>
+<body class="home">
+<div class="barra-data">
+  <div class="faixa">
+    <span id="hoje">Notícias do Brasil e do mundo</span>
+    <a href="https://www.youtube.com/@noticiasimplificada?sub_confirmation=1">Inscreva-se no canal</a>
+  </div>
+</div>
+
 <header class="topo">
   <div class="faixa">
     <a href="index.html"><img src="logo.png" alt="Notícia Simplificada"></a>
     <nav>
-      <a href="index.html" aria-current="page">Início</a>
-      <a href="privacidade.html">Privacidade</a>
-      <a href="termos.html">Termos de uso</a>
+      <a href="#ultimas">Últimas</a>
+      <a href="#pilulas">Pílulas</a>
+      <a href="#sobre">Sobre</a>
+      <a class="nav-botao" href="https://www.youtube.com/@noticiasimplificada">YouTube</a>
     </nav>
-  </div>
-  <div class="destaque">
-    <h1>Notícias de hoje, <span>explicadas de um jeito simples</span></h1>
-    <p>O que aconteceu, o que muda para você e o que vem depois. Vídeos curtos sobre política, economia, direitos do trabalhador, benefícios, clima, saúde, ciência e tecnologia.</p>
-    <a class="botao" href="https://www.youtube.com/@noticiasimplificada">Assistir no YouTube</a>
   </div>
 </header>
 
-<main>
-  <h2>Como fazemos</h2>
-  <div class="grade">
-    <div class="cartao">
-      <h3>Fatos conferidos</h3>
-      <p>Cada informação é conferida em fontes oficiais e de referência, como Agência Brasil, gov.br e IBGE, e as fontes vão na descrição de cada vídeo.</p>
+<main class="principal">
+  <section class="manchete" id="manchete" aria-live="polite">
+    <div class="esqueleto manchete-esq"></div>
+  </section>
+
+  <section id="ultimas">
+    <div class="titulo-secao">
+      <h2>Últimas notícias</h2>
+      <a href="https://www.youtube.com/@noticiasimplificada/videos">Ver todas no YouTube →</a>
     </div>
-    <div class="cartao">
-      <h3>Tom neutro</h3>
-      <p>Mostramos o fato e o que cada lado diz, sem opinião e sem previsão. O que não está confirmado fica de fora.</p>
+    <div class="grade-noticias" id="grade">
+      <div class="esqueleto cartao-esq"></div>
+      <div class="esqueleto cartao-esq"></div>
+      <div class="esqueleto cartao-esq"></div>
     </div>
-    <div class="cartao">
-      <h3>Direto ao ponto</h3>
-      <p>Um vídeo de cerca de 2 minutos e um Short de menos de 1 minuto, com números e prazos em animações.</p>
+  </section>
+
+  <section id="pilulas">
+    <div class="titulo-secao">
+      <h2>Pílulas do dia</h2>
+      <a href="https://www.youtube.com/@noticiasimplificada/shorts">Ver todos os Shorts →</a>
     </div>
-    <div class="cartao">
-      <h3>Transparente</h3>
-      <p>A narração é feita com voz sintética e os vídeos são marcados como conteúdo gerado com ajuda de IA. Imagens e músicas são de bancos livres, com créditos.</p>
+    <p class="secao-sub">A notícia em menos de um minuto.</p>
+    <div class="faixa-shorts" id="shorts"></div>
+  </section>
+
+  <noscript>
+    <p>Para ver as últimas notícias, ative o JavaScript ou acesse o <a href="https://www.youtube.com/@noticiasimplificada">canal no YouTube</a>.</p>
+  </noscript>
+</main>
+
+<section class="faixa-sobre" id="sobre">
+  <div class="faixa">
+    <div class="sobre-texto">
+      <span class="selo">Sobre o canal</span>
+      <h2>Notícias de hoje, explicadas de um jeito simples</h2>
+      <p>O que aconteceu, o que muda para você e o que vem depois. Política, economia, direitos do trabalhador, benefícios, clima, saúde, ciência e tecnologia em vídeos curtos e diretos.</p>
+    </div>
+    <div class="pilares">
+      <div class="pilar"><strong>Fatos conferidos</strong><span>Cada informação é conferida em fontes oficiais e de referência, como Agência Brasil, gov.br e IBGE. As fontes vão na descrição de cada vídeo.</span></div>
+      <div class="pilar"><strong>Tom neutro</strong><span>Mostramos o fato e o que cada lado diz, sem opinião e sem previsão. O que não está confirmado fica de fora.</span></div>
+      <div class="pilar"><strong>Direto ao ponto</strong><span>Cerca de 2 minutos por notícia e um Short de menos de 1 minuto, com números e prazos em animações.</span></div>
+      <div class="pilar"><strong>Transparente</strong><span>Narração com voz sintética e vídeos marcados como conteúdo feito com ajuda de IA. Imagens e músicas de bancos livres, com créditos.</span></div>
     </div>
   </div>
+</section>
 
-  <h2>Sobre o app de publicação</h2>
-  <p>O canal usa um aplicativo próprio, conectado à API de Dados do YouTube, só para enviar os vídeos do Notícia Simplificada e organizar título, descrição, miniatura e playlists. O app não é oferecido ao público e não acessa dados de outras pessoas. Veja a <a href="privacidade.html">Política de Privacidade</a> e os <a href="termos.html">Termos de Uso</a>.</p>
-
-  <h2>Contato</h2>
-  <p>E-mail: <a href="mailto:noticiasimplificada@outlook.com">noticiasimplificada@outlook.com</a></p>
-</main>
+<section class="chamada">
+  <div class="faixa">
+    <div>
+      <h2>Receba as notícias do dia</h2>
+      <p>Inscreva-se e ative o sininho para saber quando sai vídeo novo.</p>
+    </div>
+    <a class="botao" href="https://www.youtube.com/@noticiasimplificada?sub_confirmation=1">Inscrever-se no YouTube</a>
+  </div>
+</section>
 
 <footer>
   <div class="faixa">
-    <span>© 2026 Notícia Simplificada</span>
-    <span><a href="privacidade.html">Privacidade</a> · <a href="termos.html">Termos de uso</a></span>
+    <div>
+      <img class="rodape-logo" src="logo.png" alt="Notícia Simplificada">
+      <p>Contato: <a href="mailto:noticiasimplificada@outlook.com">noticiasimplificada@outlook.com</a></p>
+    </div>
+    <div class="rodape-links">
+      <a href="https://www.youtube.com/@noticiasimplificada">YouTube</a>
+      <a href="privacidade.html">Política de Privacidade</a>
+      <a href="termos.html">Termos de uso</a>
+      <span>© 2026 Notícia Simplificada</span>
+    </div>
   </div>
 </footer>
+
+<script>
+(function () {
+  var hoje = document.getElementById("hoje");
+  try {
+    var d = new Date().toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+    hoje.textContent = d.charAt(0).toUpperCase() + d.slice(1);
+  } catch (e) {}
+
+  var EDITORIAS = [
+    ["Economia", /fgts|bolsa fam|pobreza|renda|sal[aá]rio|inss|imposto|pre[cç]o|d[oó]lar|infla|juros|ibge|pix|benef/i],
+    ["Trabalho", /escala|6x1|5x2|emprego|trabalh|clt|f[eé]rias/i],
+    ["Política", /stf|supremo|congresso|senado|c[aâ]mara|lei |lula|minist|elei|governo/i],
+    ["Clima", /clima|el ni[nñ]o|chuva|calor|seca|tempestade|frio/i],
+    ["Saúde", /sa[uú]de|vacina|sus|doen|hospital/i],
+    ["Tecnologia", /tecnolog|intelig[eê]ncia artificial| ia |internet|celular/i]
+  ];
+  function editoria(t) {
+    for (var i = 0; i < EDITORIAS.length; i++) if (EDITORIAS[i][1].test(" " + t + " ")) return EDITORIAS[i][0];
+    return "Brasil";
+  }
+  function quando(iso) {
+    var d = new Date(iso), s = (Date.now() - d) / 1000;
+    if (isNaN(s)) return "";
+    if (s < 3600) return "há " + Math.max(1, Math.round(s / 60)) + " min";
+    if (s < 86400) return "há " + Math.round(s / 3600) + " h";
+    if (s < 172800) return "ontem";
+    return d.toLocaleDateString("pt-BR", { day: "numeric", month: "short" });
+  }
+  function el(tag, cls, txt) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (txt) e.textContent = txt;
+    return e;
+  }
+  function capa(id, qual, alt) {
+    var img = el("img");
+    img.loading = "lazy";
+    img.alt = alt;
+    img.src = "https://i.ytimg.com/vi/" + id + "/" + qual + ".jpg";
+    if (qual === "maxresdefault") img.onerror = function () { this.onerror = null; this.src = "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg"; };
+    return img;
+  }
+  function meta(v) {
+    var m = el("div", "meta");
+    m.appendChild(el("span", "editoria", editoria(v.titulo)));
+    m.appendChild(el("span", "quando", quando(v.data)));
+    return m;
+  }
+
+  function manchete(v) {
+    var s = document.getElementById("manchete");
+    s.innerHTML = "";
+    var a = el("a", "manchete-link");
+    a.href = v.link; a.target = "_blank"; a.rel = "noopener";
+    var fig = el("div", "manchete-capa");
+    fig.appendChild(capa(v.id, "maxresdefault", v.titulo));
+    fig.appendChild(el("span", "play", "▶"));
+    var txt = el("div", "manchete-texto");
+    txt.appendChild(el("span", "selo", "Destaque"));
+    txt.appendChild(el("h1", null, v.titulo));
+    if (v.resumo) txt.appendChild(el("p", null, v.resumo));
+    txt.appendChild(meta(v));
+    txt.appendChild(el("span", "assistir", "Assistir agora →"));
+    a.appendChild(fig); a.appendChild(txt);
+    s.appendChild(a);
+  }
+
+  function cartao(v) {
+    var a = el("a", "noticia");
+    a.href = v.link; a.target = "_blank"; a.rel = "noopener";
+    var fig = el("div", "noticia-capa");
+    fig.appendChild(capa(v.id, "mqdefault", v.titulo));
+    fig.appendChild(el("span", "play", "▶"));
+    a.appendChild(fig);
+    var corpo = el("div", "noticia-corpo");
+    corpo.appendChild(meta(v));
+    corpo.appendChild(el("h3", null, v.titulo));
+    a.appendChild(corpo);
+    return a;
+  }
+
+  function short(v) {
+    var a = el("a", "short");
+    a.href = v.link; a.target = "_blank"; a.rel = "noopener";
+    var fig = el("div", "short-capa");
+    fig.appendChild(capa(v.id, "hqdefault", v.titulo));
+    a.appendChild(fig);
+    a.appendChild(el("span", "short-titulo", v.titulo));
+    return a;
+  }
+
+  function falhou() {
+    document.getElementById("manchete").innerHTML =
+      '<div class="aviso">Não foi possível carregar as notícias agora. Veja os vídeos direto no <a href="https://www.youtube.com/@noticiasimplificada">canal no YouTube</a>.</div>';
+    document.getElementById("grade").innerHTML = "";
+  }
+
+  fetch("videos.json", { cache: "no-cache" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) {
+      var todos = (d.videos || []).slice().sort(function (a, b) { return new Date(b.data) - new Date(a.data); });
+      var longos = todos.filter(function (v) { return !v.short; });
+      var curtos = todos.filter(function (v) { return v.short; });
+      if (!longos.length) return falhou();
+      manchete(longos[0]);
+      var g = document.getElementById("grade");
+      g.innerHTML = "";
+      longos.slice(1, 7).forEach(function (v) { g.appendChild(cartao(v)); });
+      var sh = document.getElementById("shorts");
+      curtos.slice(0, 8).forEach(function (v) { sh.appendChild(short(v)); });
+      if (!curtos.length) document.getElementById("pilulas").hidden = true;
+    })
+    .catch(falhou);
+})();
+</script>
 </body>
 </html>
