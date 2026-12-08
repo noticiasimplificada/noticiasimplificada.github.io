@@ -2,6 +2,24 @@
  "canal": "UCvRI6txYWs-RvxypZA0kVZQ",
  "videos": [
   {
+   "id": "oCAo6vPbknQ",
+   "titulo": "Enchente em Capivari e região: o que se sabe",
+   "data": "2026-12-08T12:41:08+00:00",
+   "resumo": "O temporal de 7 de dezembro de 2026 deixou 402 desabrigados e 1.290 desalojados na região de Campinas (SP), segundo a Defesa Civil. Em Capivari, o rio chegou a 4,48 metros e 1.200 casas foram atingidas. Na Grande São Paulo, o vento deixou cerca de 820 mil clientes da Enel sem luz",
+   "short": true,
+   "views": 156,
+   "link": "https://www.youtube.com/shorts/oCAo6vPbknQ"
+  },
+  {
+   "id": "GpF4Kj351t8",
+   "titulo": "Enchente no interior de SP: 1.290 desalojados, Capivari debaixo d'água e mais chuva até quinta",
+   "data": "2026-12-08T12:40:50+00:00",
+   "resumo": "O temporal de 7 de dezembro de 2026 deixou 402 desabrigados e 1.290 desalojados na região de Campinas (SP), segundo a Defesa Civil. Em Capivari, o rio chegou a 4,48 metros e 1.200 casas foram atingidas. Na Grande São Paulo, o vento deixou cerca de 820 mil clientes da Enel sem luz",
+   "short": false,
+   "views": 2,
+   "link": "https://www.youtube.com/watch?v=GpF4Kj351t8"
+  },
+  {
    "id": "HqZrBqr82d8",
    "titulo": "Pacote fiscal: o que o governo anunciou",
    "data": "2026-12-07T20:58:57+00:00",
@@ -25,7 +43,7 @@
    "data": "2026-12-07T13:11:43+00:00",
    "resumo": "O governo Lula anuncia nesta segunda-feira, 7 de dezembro, às 15h, a nova etapa do pacote de ajuste fiscal. Veja o que já está confirmado, o que a imprensa apurou sobre as medidas (PEC, emendas parlamentares, travas em gastos obrigatórios, limite de despesas), quanto o pacote pod",
    "short": true,
-   "views": 743,
+   "views": 768,
    "link": "https://www.youtube.com/shorts/-jFxsN2VA58"
   },
   {
@@ -117,24 +135,6 @@
    "short": true,
    "views": 40,
    "link": "https://www.youtube.com/shorts/PppG4CcdvjQ"
-  },
-  {
-   "id": "a0mbw5Ylxow",
-   "titulo": "Pobreza cai ao menor nível desde 2012: o que mostra o IBGE e quem ainda é mais afetado",
-   "data": "2026-12-04T16:54:15+00:00",
-   "resumo": "A pobreza no Brasil caiu para 24,8% da população em 2025, o menor nível da série histórica do IBGE, iniciada em 2012. Entenda o que a Síntese de Indicadores Sociais mostra, por que a pobreza caiu, o que não melhorou e quem ainda é mais afetado.",
-   "short": false,
-   "views": 10,
-   "link": "https://www.youtube.com/watch?v=a0mbw5Ylxow"
-  },
-  {
-   "id": "TW4juC4M0Sg",
-   "titulo": "STF começa a julgar a Lei da Dosimetria",
-   "data": "2026-12-04T11:29:29+00:00",
-   "resumo": "O STF começou a julgar, no plenário virtual, a Lei da Dosimetria, que pode reduzir as penas dos condenados pelo 8 de Janeiro e pela trama golpista. Entenda o que a lei muda, quem pode ser afetado, o que dizem a AGU, a PGR e o Senado e quais são os próximos passos.",
-   "short": true,
-   "views": 48,
-   "link": "https://www.youtube.com/shorts/TW4juC4M0Sg"
   }
  ]
 }
