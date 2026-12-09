@@ -2,12 +2,30 @@
  "canal": "UCvRI6txYWs-RvxypZA0kVZQ",
  "videos": [
   {
+   "id": "LaX_H2J2Kfs",
+   "titulo": "Ciclone e alerta laranja em 366 cidades nesta quinta",
+   "data": "2026-12-09T13:30:30+00:00",
+   "resumo": "Um ciclone extratropical deve se formar perto do Uruguai, e o Inmet emitiu alerta laranja de tempestade para 366 cidades na quinta (10). Veja onde, o que esperar e o que fazer.",
+   "short": true,
+   "views": 70,
+   "link": "https://www.youtube.com/shorts/LaX_H2J2Kfs"
+  },
+  {
+   "id": "sXBi9dJo_E4",
+   "titulo": "Ciclone extratropical e alerta laranja de tempestade em 366 cidades: o que esperar até domingo",
+   "data": "2026-12-09T12:55:21+00:00",
+   "resumo": "Um ciclone extratropical deve se formar perto do Uruguai, e o Inmet emitiu alerta laranja de tempestade para 366 cidades na quinta (10). Veja onde, o que esperar e o que fazer.",
+   "short": false,
+   "views": 1,
+   "link": "https://www.youtube.com/watch?v=sXBi9dJo_E4"
+  },
+  {
    "id": "rnfewGz3JQo",
    "titulo": "Redes sociais proibidas para menores de 16 no Reino Unido",
    "data": "2026-12-08T15:10:59+00:00",
    "resumo": "O Reino Unido anunciou que menores de 16 anos não poderão ter conta em redes sociais a partir de 26 de maio de 2027. A lista deve incluir YouTube, Instagram, Facebook, TikTok, Snapchat e X; aplicativos de mensagem, jogos e serviços de educação, saúde e música ficam de fora. Veja ",
    "short": true,
-   "views": 66,
+   "views": 68,
    "link": "https://www.youtube.com/shorts/rnfewGz3JQo"
   },
   {
@@ -43,7 +61,7 @@
    "data": "2026-12-07T20:58:57+00:00",
    "resumo": "O governo apresentou nesta segunda-feira, 7 de dezembro de 2026, a segunda etapa do plano de equilíbrio das contas públicas, com impacto estimado de cerca de R$ 100 bilhões por ano. Veja o gatilho que limita os gastos quando a dívida sobe, o corte de 30% nas emendas parlamentares",
    "short": true,
-   "views": 700,
+   "views": 702,
    "link": "https://www.youtube.com/shorts/HqZrBqr82d8"
   },
   {
@@ -117,24 +135,6 @@
    "short": true,
    "views": 1491,
    "link": "https://www.youtube.com/shorts/f2HvSPcr0Tc"
-  },
-  {
-   "id": "zEQBBJ5ig_o",
-   "titulo": "Alerta laranja de tempestade no domingo: estados, riscos e o que fazer",
-   "data": "2026-12-05T22:24:59+00:00",
-   "resumo": "O Inmet emitiu alerta laranja de tempestade para domingo, 6 de dezembro, em áreas de São Paulo, Minas Gerais, Rio de Janeiro, Paraná, Santa Catarina e Mato Grosso do Sul. Veja o que esperar, onde a atenção é maior, como fica a segunda-feira e o que fazer para se proteger.",
-   "short": false,
-   "views": 97,
-   "link": "https://www.youtube.com/watch?v=zEQBBJ5ig_o"
-  },
-  {
-   "id": "ymu_1_2ntdQ",
-   "titulo": "Autônomo agora tem CNPJ próprio: quem precisa",
-   "data": "2026-12-05T12:09:02+00:00",
-   "resumo": "A Receita Federal liberou o CNPJ para pessoas físicas com atividade econômica, apelidado de CNPJ técnico. Entenda para que serve, quem precisa, quem fica de fora, como fazer o pedido e o que muda a partir de 1º de janeiro de 2027.",
-   "short": true,
-   "views": 46,
-   "link": "https://www.youtube.com/shorts/ymu_1_2ntdQ"
   }
  ]
 }
