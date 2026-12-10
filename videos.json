@@ -2,12 +2,30 @@
  "canal": "UCvRI6txYWs-RvxypZA0kVZQ",
  "videos": [
   {
+   "id": "cQ0ZSniMjpA",
+   "titulo": "Posse de Lula: quem paga os shows?",
+   "data": "2026-12-10T12:14:41+00:00",
+   "resumo": "O governo reforçou o orçamento do Ministério da Cultura e, segundo a Folha, o pedido citou a posse de Lula, em 5 de janeiro de 2027. Veja quem paga os shows na Esplanada.",
+   "short": true,
+   "views": 1,
+   "link": "https://www.youtube.com/shorts/cQ0ZSniMjpA"
+  },
+  {
+   "id": "lv-k1t3AgoY",
+   "titulo": "Posse de Lula: R$ 15 milhões para a Cultura e quem paga os shows de 5 de janeiro",
+   "data": "2026-12-10T12:09:57+00:00",
+   "resumo": "O governo reforçou o orçamento do Ministério da Cultura e, segundo a Folha, o pedido citou a posse de Lula, em 5 de janeiro de 2027. Veja quem paga os shows na Esplanada.",
+   "short": false,
+   "views": 1,
+   "link": "https://www.youtube.com/watch?v=lv-k1t3AgoY"
+  },
+  {
    "id": "Msed6DNMtoE",
    "titulo": "Abono PIS/Pasep 2027: começa em 15 de fevereiro",
    "data": "2026-12-09T23:49:00+00:00",
    "resumo": "O abono salarial do PIS/Pasep de 2027 deve começar a ser pago em 15 de fevereiro, pela regra fixa do Codefat. Veja as datas por mês de nascimento, quem tem direito, quanto recebe e onde sacar.",
    "short": true,
-   "views": 205,
+   "views": 213,
    "link": "https://www.youtube.com/shorts/Msed6DNMtoE"
   },
   {
@@ -25,7 +43,7 @@
    "data": "2026-12-09T19:16:36+00:00",
    "resumo": "O Orçamento de 2027 prevê salário mínimo de R$ 1.741 a partir de janeiro, alta de 7,4% sobre os R$ 1.621 de hoje. Veja como é feita a conta, quando sai o valor oficial e quem é afetado.",
    "short": true,
-   "views": 1411,
+   "views": 1415,
    "link": "https://www.youtube.com/shorts/RKeUIZS7xe0"
   },
   {
@@ -117,24 +135,6 @@
    "short": true,
    "views": 863,
    "link": "https://www.youtube.com/shorts/-jFxsN2VA58"
-  },
-  {
-   "id": "PlbrJ9DGTyg",
-   "titulo": "Pacote fiscal hoje às 15h: o que está confirmado e o que se espera",
-   "data": "2026-12-07T13:11:18+00:00",
-   "resumo": "O governo Lula anuncia nesta segunda-feira, 7 de dezembro, às 15h, a nova etapa do pacote de ajuste fiscal. Veja o que já está confirmado, o que a imprensa apurou sobre as medidas (PEC, emendas parlamentares, travas em gastos obrigatórios, limite de despesas), quanto o pacote pod",
-   "short": false,
-   "views": 11,
-   "link": "https://www.youtube.com/watch?v=PlbrJ9DGTyg"
-  },
-  {
-   "id": "nVEiDJFHz-4",
-   "titulo": "Alerta laranja de tempestade em 623 cidades na segunda",
-   "data": "2026-12-06T19:00:56+00:00",
-   "resumo": "O Inmet emitiu alerta laranja de tempestade para segunda-feira, 7 de dezembro, em 623 cidades de São Paulo, Paraná, Minas Gerais, Mato Grosso do Sul e Goiás. Veja o que esperar, quais cidades estão no aviso, como fica a terça-feira e o que fazer para se proteger.",
-   "short": true,
-   "views": 1383,
-   "link": "https://www.youtube.com/shorts/nVEiDJFHz-4"
   }
  ]
 }
