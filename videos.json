@@ -2,12 +2,30 @@
  "canal": "UCvRI6txYWs-RvxypZA0kVZQ",
  "videos": [
   {
+   "id": "Msed6DNMtoE",
+   "titulo": "Abono PIS/Pasep 2027: começa em 15 de fevereiro",
+   "data": "2026-12-09T23:49:00+00:00",
+   "resumo": "O abono salarial do PIS/Pasep de 2027 deve começar a ser pago em 15 de fevereiro, pela regra fixa do Codefat. Veja as datas por mês de nascimento, quem tem direito, quanto recebe e onde sacar.",
+   "short": true,
+   "views": 17,
+   "link": "https://www.youtube.com/shorts/Msed6DNMtoE"
+  },
+  {
+   "id": "MvDZvL148SU",
+   "titulo": "Abono PIS/Pasep 2027: calendário por mês de nascimento, quem tem direito e quanto recebe",
+   "data": "2026-12-09T23:48:44+00:00",
+   "resumo": "O abono salarial do PIS/Pasep de 2027 deve começar a ser pago em 15 de fevereiro, pela regra fixa do Codefat. Veja as datas por mês de nascimento, quem tem direito, quanto recebe e onde sacar.",
+   "short": false,
+   "views": 0,
+   "link": "https://www.youtube.com/watch?v=MvDZvL148SU"
+  },
+  {
    "id": "RKeUIZS7xe0",
    "titulo": "Salário mínimo de 2027: R$ 1.741 em janeiro",
    "data": "2026-12-09T19:16:36+00:00",
    "resumo": "O Orçamento de 2027 prevê salário mínimo de R$ 1.741 a partir de janeiro, alta de 7,4% sobre os R$ 1.621 de hoje. Veja como é feita a conta, quando sai o valor oficial e quem é afetado.",
    "short": true,
-   "views": 1002,
+   "views": 1267,
    "link": "https://www.youtube.com/shorts/RKeUIZS7xe0"
   },
   {
@@ -25,7 +43,7 @@
    "data": "2026-12-09T13:30:30+00:00",
    "resumo": "Um ciclone extratropical deve se formar perto do Uruguai, e o Inmet emitiu alerta laranja de tempestade para 366 cidades na quinta (10). Veja onde, o que esperar e o que fazer.",
    "short": true,
-   "views": 691,
+   "views": 749,
    "link": "https://www.youtube.com/shorts/LaX_H2J2Kfs"
   },
   {
@@ -34,7 +52,7 @@
    "data": "2026-12-09T12:55:21+00:00",
    "resumo": "Um ciclone extratropical deve se formar perto do Uruguai, e o Inmet emitiu alerta laranja de tempestade para 366 cidades na quinta (10). Veja onde, o que esperar e o que fazer.",
    "short": false,
-   "views": 7,
+   "views": 8,
    "link": "https://www.youtube.com/watch?v=sXBi9dJo_E4"
   },
   {
@@ -43,7 +61,7 @@
    "data": "2026-12-08T15:10:59+00:00",
    "resumo": "O Reino Unido anunciou que menores de 16 anos não poderão ter conta em redes sociais a partir de 26 de maio de 2027. A lista deve incluir YouTube, Instagram, Facebook, TikTok, Snapchat e X; aplicativos de mensagem, jogos e serviços de educação, saúde e música ficam de fora. Veja ",
    "short": true,
-   "views": 72,
+   "views": 76,
    "link": "https://www.youtube.com/shorts/rnfewGz3JQo"
   },
   {
@@ -79,7 +97,7 @@
    "data": "2026-12-07T20:58:57+00:00",
    "resumo": "O governo apresentou nesta segunda-feira, 7 de dezembro de 2026, a segunda etapa do plano de equilíbrio das contas públicas, com impacto estimado de cerca de R$ 100 bilhões por ano. Veja o gatilho que limita os gastos quando a dívida sobe, o corte de 30% nas emendas parlamentares",
    "short": true,
-   "views": 708,
+   "views": 717,
    "link": "https://www.youtube.com/shorts/HqZrBqr82d8"
   },
   {
@@ -117,24 +135,6 @@
    "short": true,
    "views": 1385,
    "link": "https://www.youtube.com/shorts/nVEiDJFHz-4"
-  },
-  {
-   "id": "ypj3aW2-iUI",
-   "titulo": "Alerta laranja de tempestade na segunda: 623 cidades em 5 estados, o que esperar",
-   "data": "2026-12-06T19:00:28+00:00",
-   "resumo": "O Inmet emitiu alerta laranja de tempestade para segunda-feira, 7 de dezembro, em 623 cidades de São Paulo, Paraná, Minas Gerais, Mato Grosso do Sul e Goiás. Veja o que esperar, quais cidades estão no aviso, como fica a terça-feira e o que fazer para se proteger.",
-   "short": false,
-   "views": 35,
-   "link": "https://www.youtube.com/watch?v=ypj3aW2-iUI"
-  },
-  {
-   "id": "YnJO-I4MCsA",
-   "titulo": "Bitcoin cai mais de 40% após alerta sobre criptografia",
-   "data": "2026-12-06T13:36:32+00:00",
-   "resumo": "O bitcoin perdeu mais de 40% do valor em um mês depois que a NSA, agência de segurança dos Estados Unidos, alertou que descobertas de empresas de inteligência artificial são uma ameaça significativa à criptografia usada hoje na internet. Veja o que é a criptografia, o que dizem a",
-   "short": true,
-   "views": 27,
-   "link": "https://www.youtube.com/shorts/YnJO-I4MCsA"
   }
  ]
 }
