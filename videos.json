@@ -2,12 +2,30 @@
  "canal": "UCvRI6txYWs-RvxypZA0kVZQ",
  "videos": [
   {
+   "id": "4EHP9Gtikow",
+   "titulo": "Hackers e Pix: o que se sabe do caso da Caixa",
+   "data": "2026-12-11T11:53:43+00:00",
+   "resumo": "Uma coluna diz que criminosos levaram R$ 140 milhões de uma conta interna da Caixa via Pix; a Caixa diz que não identificou prejuízo. Veja o que está confirmado, o ataque ao Porto de Santos, as regras de segurança do Pix e como se proteger de golpes.",
+   "short": true,
+   "views": 4,
+   "link": "https://www.youtube.com/shorts/4EHP9Gtikow"
+  },
+  {
+   "id": "2op-YEHs0_E",
+   "titulo": "Ataque hacker na Caixa via Pix? O que se sabe, o Porto de Santos e como se proteger",
+   "data": "2026-12-11T11:52:29+00:00",
+   "resumo": "Uma coluna diz que criminosos levaram R$ 140 milhões de uma conta interna da Caixa via Pix; a Caixa diz que não identificou prejuízo. Veja o que está confirmado, o ataque ao Porto de Santos, as regras de segurança do Pix e como se proteger de golpes.",
+   "short": false,
+   "views": 1,
+   "link": "https://www.youtube.com/watch?v=2op-YEHs0_E"
+  },
+  {
    "id": "fdRfzeaANXw",
    "titulo": "Rodovida: PRF aperta a fiscalização nas estradas",
    "data": "2026-12-10T23:52:10+00:00",
    "resumo": "A Polícia Rodoviária Federal começa em 11 de dezembro a Operação Rodovida 2026/2027, que vai até 14 de fevereiro de 2027. Veja o que vai ser fiscalizado e os números da última edição.",
    "short": true,
-   "views": 234,
+   "views": 306,
    "link": "https://www.youtube.com/shorts/fdRfzeaANXw"
   },
   {
@@ -16,7 +34,7 @@
    "data": "2026-12-10T23:51:54+00:00",
    "resumo": "A Polícia Rodoviária Federal começa em 11 de dezembro a Operação Rodovida 2026/2027, que vai até 14 de fevereiro de 2027. Veja o que vai ser fiscalizado e os números da última edição.",
    "short": false,
-   "views": 2,
+   "views": 4,
    "link": "https://www.youtube.com/watch?v=-gCK-2JEHmQ"
   },
   {
@@ -79,7 +97,7 @@
    "data": "2026-12-09T13:30:30+00:00",
    "resumo": "Um ciclone extratropical deve se formar perto do Uruguai, e o Inmet emitiu alerta laranja de tempestade para 366 cidades na quinta (10). Veja onde, o que esperar e o que fazer.",
    "short": true,
-   "views": 952,
+   "views": 956,
    "link": "https://www.youtube.com/shorts/LaX_H2J2Kfs"
   },
   {
@@ -88,7 +106,7 @@
    "data": "2026-12-09T12:55:21+00:00",
    "resumo": "Um ciclone extratropical deve se formar perto do Uruguai, e o Inmet emitiu alerta laranja de tempestade para 366 cidades na quinta (10). Veja onde, o que esperar e o que fazer.",
    "short": false,
-   "views": 57,
+   "views": 74,
    "link": "https://www.youtube.com/watch?v=sXBi9dJo_E4"
   },
   {
@@ -117,24 +135,6 @@
    "short": true,
    "views": 1990,
    "link": "https://www.youtube.com/shorts/oCAo6vPbknQ"
-  },
-  {
-   "id": "GpF4Kj351t8",
-   "titulo": "Enchente no interior de SP: 1.290 desalojados, Capivari debaixo d'água e mais chuva até quinta",
-   "data": "2026-12-08T12:40:50+00:00",
-   "resumo": "O temporal de 7 de dezembro de 2026 deixou 402 desabrigados e 1.290 desalojados na região de Campinas (SP), segundo a Defesa Civil. Em Capivari, o rio chegou a 4,48 metros e 1.200 casas foram atingidas. Na Grande São Paulo, o vento deixou cerca de 820 mil clientes da Enel sem luz",
-   "short": false,
-   "views": 211,
-   "link": "https://www.youtube.com/watch?v=GpF4Kj351t8"
-  },
-  {
-   "id": "HqZrBqr82d8",
-   "titulo": "Pacote fiscal: o que o governo anunciou",
-   "data": "2026-12-07T20:58:57+00:00",
-   "resumo": "O governo apresentou nesta segunda-feira, 7 de dezembro de 2026, a segunda etapa do plano de equilíbrio das contas públicas, com impacto estimado de cerca de R$ 100 bilhões por ano. Veja o gatilho que limita os gastos quando a dívida sobe, o corte de 30% nas emendas parlamentares",
-   "short": true,
-   "views": 714,
-   "link": "https://www.youtube.com/shorts/HqZrBqr82d8"
   }
  ]
 }
