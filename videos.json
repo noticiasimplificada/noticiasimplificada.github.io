@@ -2,12 +2,30 @@
  "canal": "UCvRI6txYWs-RvxypZA0kVZQ",
  "videos": [
   {
+   "id": "_QLLil7q6Y8",
+   "titulo": "Água em SP: 27% das análises reprovadas em janeiro",
+   "data": "2026-12-13T17:35:43+00:00",
+   "resumo": "Os boletins de vigilância da Prefeitura de São Paulo mostram que a água da rede da Sabesp teve mais análises reprovadas em 2026 do que em 2025: em janeiro, 27% das amostras ficaram fora do padrão, contra 13,1% um ano antes. O item que mais falhou foi o cloro. Veja o que dizem a S",
+   "short": true,
+   "views": 2,
+   "link": "https://www.youtube.com/shorts/_QLLil7q6Y8"
+  },
+  {
+   "id": "aLWGUTkMHow",
+   "titulo": "Água em SP: análises reprovadas sobem em 2026; o que dizem a Sabesp e a prefeitura",
+   "data": "2026-12-13T17:35:25+00:00",
+   "resumo": "Os boletins de vigilância da Prefeitura de São Paulo mostram que a água da rede da Sabesp teve mais análises reprovadas em 2026 do que em 2025: em janeiro, 27% das amostras ficaram fora do padrão, contra 13,1% um ano antes. O item que mais falhou foi o cloro. Veja o que dizem a S",
+   "short": false,
+   "views": 0,
+   "link": "https://www.youtube.com/watch?v=aLWGUTkMHow"
+  },
+  {
    "id": "fUQ133rK-nY",
    "titulo": "Alerta laranja de tempestade em 769 cidades neste domingo",
    "data": "2026-12-12T23:31:55+00:00",
    "resumo": "O Inmet emitiu alerta laranja de tempestade para este domingo (13) em 769 cidades do Rio Grande do Sul, de Santa Catarina, do Paraná e de Mato Grosso do Sul, com chuva de até 100 mm no dia, vento de até 100 km/h e granizo. Outras 2.793 cidades estão em alerta amarelo. Veja também",
    "short": true,
-   "views": 1266,
+   "views": 1273,
    "link": "https://www.youtube.com/shorts/fUQ133rK-nY"
   },
   {
@@ -61,7 +79,7 @@
    "data": "2026-12-10T23:52:10+00:00",
    "resumo": "A Polícia Rodoviária Federal começa em 11 de dezembro a Operação Rodovida 2026/2027, que vai até 14 de fevereiro de 2027. Veja o que vai ser fiscalizado e os números da última edição.",
    "short": true,
-   "views": 1201,
+   "views": 1202,
    "link": "https://www.youtube.com/shorts/fdRfzeaANXw"
   },
   {
@@ -70,7 +88,7 @@
    "data": "2026-12-10T23:51:54+00:00",
    "resumo": "A Polícia Rodoviária Federal começa em 11 de dezembro a Operação Rodovida 2026/2027, que vai até 14 de fevereiro de 2027. Veja o que vai ser fiscalizado e os números da última edição.",
    "short": false,
-   "views": 16,
+   "views": 17,
    "link": "https://www.youtube.com/watch?v=-gCK-2JEHmQ"
   },
   {
@@ -79,7 +97,7 @@
    "data": "2026-12-10T12:14:41+00:00",
    "resumo": "O governo reforçou o orçamento do Ministério da Cultura e, segundo a Folha, o pedido citou a posse de Lula, em 5 de janeiro de 2027. Veja quem paga os shows na Esplanada.",
    "short": true,
-   "views": 912,
+   "views": 914,
    "link": "https://www.youtube.com/shorts/cQ0ZSniMjpA"
   },
   {
@@ -117,24 +135,6 @@
    "short": true,
    "views": 1603,
    "link": "https://www.youtube.com/shorts/RKeUIZS7xe0"
-  },
-  {
-   "id": "XecJuJzwqlE",
-   "titulo": "Salário mínimo de 2027 deve ser R$ 1.741: como é a conta e o que muda",
-   "data": "2026-12-09T19:16:09+00:00",
-   "resumo": "O Orçamento de 2027 prevê salário mínimo de R$ 1.741 a partir de janeiro, alta de 7,4% sobre os R$ 1.621 de hoje. Veja como é feita a conta, quando sai o valor oficial e quem é afetado.",
-   "short": false,
-   "views": 3,
-   "link": "https://www.youtube.com/watch?v=XecJuJzwqlE"
-  },
-  {
-   "id": "LaX_H2J2Kfs",
-   "titulo": "Ciclone e alerta laranja em 366 cidades nesta quinta",
-   "data": "2026-12-09T13:30:30+00:00",
-   "resumo": "Um ciclone extratropical deve se formar perto do Uruguai, e o Inmet emitiu alerta laranja de tempestade para 366 cidades na quinta (10). Veja onde, o que esperar e o que fazer.",
-   "short": true,
-   "views": 971,
-   "link": "https://www.youtube.com/shorts/LaX_H2J2Kfs"
   }
  ]
 }
