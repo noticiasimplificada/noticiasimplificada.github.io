@@ -2,6 +2,24 @@
  "canal": "UCvRI6txYWs-RvxypZA0kVZQ",
  "videos": [
   {
+   "id": "fUQ133rK-nY",
+   "titulo": "Alerta laranja de tempestade em 769 cidades neste domingo",
+   "data": "2026-12-12T23:31:55+00:00",
+   "resumo": "O Inmet emitiu alerta laranja de tempestade para este domingo (13) em 769 cidades do Rio Grande do Sul, de Santa Catarina, do Paraná e de Mato Grosso do Sul, com chuva de até 100 mm no dia, vento de até 100 km/h e granizo. Outras 2.793 cidades estão em alerta amarelo. Veja também",
+   "short": true,
+   "views": 22,
+   "link": "https://www.youtube.com/shorts/fUQ133rK-nY"
+  },
+  {
+   "id": "56QEWuMUD4Q",
+   "titulo": "Alerta de tempestade no domingo: laranja em 769 cidades de 4 estados; veja onde e o que esperar",
+   "data": "2026-12-12T23:31:35+00:00",
+   "resumo": "O Inmet emitiu alerta laranja de tempestade para este domingo (13) em 769 cidades do Rio Grande do Sul, de Santa Catarina, do Paraná e de Mato Grosso do Sul, com chuva de até 100 mm no dia, vento de até 100 km/h e granizo. Outras 2.793 cidades estão em alerta amarelo. Veja também",
+   "short": false,
+   "views": 0,
+   "link": "https://www.youtube.com/watch?v=56QEWuMUD4Q"
+  },
+  {
    "id": "q5BOl8drb7U",
    "titulo": "Grávida demitida por justa causa após fraude no ChatGPT",
    "data": "2026-12-12T12:38:09+00:00",
@@ -117,24 +135,6 @@
    "short": true,
    "views": 969,
    "link": "https://www.youtube.com/shorts/LaX_H2J2Kfs"
-  },
-  {
-   "id": "sXBi9dJo_E4",
-   "titulo": "Ciclone extratropical e alerta laranja de tempestade em 366 cidades: o que esperar até domingo",
-   "data": "2026-12-09T12:55:21+00:00",
-   "resumo": "Um ciclone extratropical deve se formar perto do Uruguai, e o Inmet emitiu alerta laranja de tempestade para 366 cidades na quinta (10). Veja onde, o que esperar e o que fazer.",
-   "short": false,
-   "views": 199,
-   "link": "https://www.youtube.com/watch?v=sXBi9dJo_E4"
-  },
-  {
-   "id": "rnfewGz3JQo",
-   "titulo": "Redes sociais proibidas para menores de 16 no Reino Unido",
-   "data": "2026-12-08T15:10:59+00:00",
-   "resumo": "O Reino Unido anunciou que menores de 16 anos não poderão ter conta em redes sociais a partir de 26 de maio de 2027. A lista deve incluir YouTube, Instagram, Facebook, TikTok, Snapchat e X; aplicativos de mensagem, jogos e serviços de educação, saúde e música ficam de fora. Veja ",
-   "short": true,
-   "views": 82,
-   "link": "https://www.youtube.com/shorts/rnfewGz3JQo"
   }
  ]
 }
