@@ -2,12 +2,30 @@
  "canal": "UCvRI6txYWs-RvxypZA0kVZQ",
  "videos": [
   {
+   "id": "sih952fLK0M",
+   "titulo": "Brasil, México e Canadá se unem no G20",
+   "data": "2026-12-15T23:59:25+00:00",
+   "resumo": "Brasil, México e Canadá anunciaram nesta terça-feira (15) uma parceria na cúpula do G20, em Doral (EUA). Os três são alvos das tarifas do governo Trump. Veja os temas da parceria, o peso de México e Canadá nas exportações, como está o tarifaço e por que o Brasil não assinou a dec",
+   "short": true,
+   "views": 0,
+   "link": "https://www.youtube.com/shorts/sih952fLK0M"
+  },
+  {
+   "id": "EnD_Q7MKVXg",
+   "titulo": "G20: Brasil, México e Canadá fecham parceria contra o tarifaço; o que muda",
+   "data": "2026-12-15T23:59:07+00:00",
+   "resumo": "Brasil, México e Canadá anunciaram nesta terça-feira (15) uma parceria na cúpula do G20, em Doral (EUA). Os três são alvos das tarifas do governo Trump. Veja os temas da parceria, o peso de México e Canadá nas exportações, como está o tarifaço e por que o Brasil não assinou a dec",
+   "short": false,
+   "views": 0,
+   "link": "https://www.youtube.com/watch?v=EnD_Q7MKVXg"
+  },
+  {
    "id": "_k_yDuOR_oU",
    "titulo": "IPVA 2027 no RS: até 26,21% de desconto",
    "data": "2026-12-15T12:02:31+00:00",
    "resumo": "O pagamento do IPVA 2027 no Rio Grande do Sul começa nesta quarta-feira (16). Quem quitar em cota única até 30 de dezembro pode ter até 26,21% de desconto, somando o Bom Motorista e o Bom Cidadão. A novidade é o Pix Automático no parcelamento em seis vezes sem juros. Veja o calen",
    "short": true,
-   "views": 125,
+   "views": 101,
    "link": "https://www.youtube.com/shorts/_k_yDuOR_oU"
   },
   {
@@ -16,7 +34,7 @@
    "data": "2026-12-15T12:02:12+00:00",
    "resumo": "O pagamento do IPVA 2027 no Rio Grande do Sul começa nesta quarta-feira (16). Quem quitar em cota única até 30 de dezembro pode ter até 26,21% de desconto, somando o Bom Motorista e o Bom Cidadão. A novidade é o Pix Automático no parcelamento em seis vezes sem juros. Veja o calen",
    "short": false,
-   "views": 16,
+   "views": 18,
    "link": "https://www.youtube.com/watch?v=Zu22MJlLYAU"
   },
   {
@@ -25,7 +43,7 @@
    "data": "2026-12-14T21:43:59+00:00",
    "resumo": "Cidades do noroeste do Rio Grande do Sul receberam mais de 200 mm de chuva entre domingo (13) e segunda-feira (14), segundo a MetSul. O Inmet manteve aviso vermelho de tempestade em parte do estado e alerta laranja em 1.260 cidades de cinco estados. Veja onde choveu mais, os rios",
    "short": true,
-   "views": 947,
+   "views": 980,
    "link": "https://www.youtube.com/shorts/X-Satna2hH4"
   },
   {
@@ -117,24 +135,6 @@
    "short": true,
    "views": 191,
    "link": "https://www.youtube.com/shorts/q5BOl8drb7U"
-  },
-  {
-   "id": "ofvmrx8Efgo",
-   "titulo": "Justa causa mantida: grávida e a fraude no ChatGPT, o vigilante do celular e o que diz a CLT",
-   "data": "2026-12-12T12:37:50+00:00",
-   "resumo": "A Justiça do Trabalho manteve a justa causa de uma funcionária grávida depois que a empresa achou, no ChatGPT aberto no computador do trabalho, um pedido para alterar uma declaração médica. Veja também o caso do vigilante do celular e o que a CLT diz.",
-   "short": false,
-   "views": 2,
-   "link": "https://www.youtube.com/watch?v=ofvmrx8Efgo"
-  },
-  {
-   "id": "4EHP9Gtikow",
-   "titulo": "Hackers e Pix: o que se sabe do caso da Caixa",
-   "data": "2026-12-11T11:53:43+00:00",
-   "resumo": "Uma coluna diz que criminosos levaram R$ 140 milhões de uma conta interna da Caixa via Pix; a Caixa diz que não identificou prejuízo. Veja o que está confirmado, o ataque ao Porto de Santos, as regras de segurança do Pix e como se proteger de golpes.",
-   "short": true,
-   "views": 105,
-   "link": "https://www.youtube.com/shorts/4EHP9Gtikow"
   }
  ]
 }
