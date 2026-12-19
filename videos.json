@@ -2,12 +2,30 @@
  "canal": "UCvRI6txYWs-RvxypZA0kVZQ",
  "videos": [
   {
+   "id": "m3finmNkqnk",
+   "titulo": "Limite de R$ 7 mil para o dinheiro recebido à noite",
+   "data": "2026-12-19T19:18:57+00:00",
+   "resumo": "O Banco Central criou um limite para o uso do dinheiro recebido à noite (das 20h às 6h), nos fins de semana e nos feriados: R$ 7 mil para pessoas físicas e R$ 30 mil para empresas até o dia útil seguinte, obrigatório a partir de 1º de março de 2027. Veja como funciona, por que o ",
+   "short": true,
+   "views": 0,
+   "link": "https://www.youtube.com/shorts/m3finmNkqnk"
+  },
+  {
+   "id": "iOPMT5-bt-I",
+   "titulo": "Pix em 2027: limite de R$ 7 mil à noite e o que muda",
+   "data": "2026-12-19T19:16:10+00:00",
+   "resumo": "O Banco Central criou um limite para o uso do dinheiro recebido à noite (das 20h às 6h), nos fins de semana e nos feriados: R$ 7 mil para pessoas físicas e R$ 30 mil para empresas até o dia útil seguinte, obrigatório a partir de 1º de março de 2027. Veja como funciona, por que o ",
+   "short": false,
+   "views": 0,
+   "link": "https://www.youtube.com/watch?v=iOPMT5-bt-I"
+  },
+  {
    "id": "xuqDTMX09xY",
    "titulo": "Vacina contra mpox chega a SP",
    "data": "2026-12-19T12:05:01+00:00",
    "resumo": "O Ministério da Saúde entregou nesta sexta-feira (18) 3 mil frascos de vacina contra a mpox ao estado de São Paulo, o que tem mais casos no país. A entrega faz parte de um lote de 25 mil doses que vai para 18 estados. Veja os números da doença em 2026, para onde vão as doses, que",
    "short": true,
-   "views": 119,
+   "views": 103,
    "link": "https://www.youtube.com/shorts/xuqDTMX09xY"
   },
   {
@@ -16,7 +34,7 @@
    "data": "2026-12-19T12:04:37+00:00",
    "resumo": "O Ministério da Saúde entregou nesta sexta-feira (18) 3 mil frascos de vacina contra a mpox ao estado de São Paulo, o que tem mais casos no país. A entrega faz parte de um lote de 25 mil doses que vai para 18 estados. Veja os números da doença em 2026, para onde vão as doses, que",
    "short": false,
-   "views": 13,
+   "views": 15,
    "link": "https://www.youtube.com/watch?v=2y2Ff2sWfRI"
   },
   {
@@ -106,7 +124,7 @@
    "data": "2026-12-14T14:59:15+00:00",
    "resumo": "Duas pesquisas do Banco Central divulgadas em 14/12/2026 pioraram as previsões para a economia. Na Firmus, as empresas esperam inflação de 5% em 2027 (era 4,5%) e crescimento de 1% (era 1,5%). No boletim Focus, o mercado prevê inflação de 5,32% e PIB de 0,7% em 2027. Veja o que i",
    "short": false,
-   "views": 6,
+   "views": 5,
    "link": "https://www.youtube.com/watch?v=KlkcpZgo9eE"
   },
   {
@@ -117,24 +135,6 @@
    "short": true,
    "views": 987,
    "link": "https://www.youtube.com/shorts/Y0Hn8SKghbc"
-  },
-  {
-   "id": "OnoEJMq9ExA",
-   "titulo": "Menos carne bovina, mais frango em 2027: o que muda no preço e no prato",
-   "data": "2026-12-13T23:14:28+00:00",
-   "resumo": "A Conab projeta queda de cerca de 3,6% na produção de carne bovina em 2027, por causa da retenção de vacas para recompor o rebanho, e mais frango no mercado brasileiro. Em novembro, as carnes subiram 3,54% no IPCA. Veja o que mostram os números, o que o Itaú BBA projeta para o co",
-   "short": false,
-   "views": 35,
-   "link": "https://www.youtube.com/watch?v=OnoEJMq9ExA"
-  },
-  {
-   "id": "_QLLil7q6Y8",
-   "titulo": "Água em SP: 27% das análises reprovadas em janeiro",
-   "data": "2026-12-13T17:35:43+00:00",
-   "resumo": "Os boletins de vigilância da Prefeitura de São Paulo mostram que a água da rede da Sabesp teve mais análises reprovadas em 2026 do que em 2025: em janeiro, 27% das amostras ficaram fora do padrão, contra 13,1% um ano antes. O item que mais falhou foi o cloro. Veja o que dizem a S",
-   "short": true,
-   "views": 561,
-   "link": "https://www.youtube.com/shorts/_QLLil7q6Y8"
   }
  ]
 }
