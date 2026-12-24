@@ -2,6 +2,24 @@
  "canal": "UCvRI6txYWs-RvxypZA0kVZQ",
  "videos": [
   {
+   "id": "KUKcQf2M3r4",
+   "titulo": "Rio no nível máximo de calor pela 1ª vez",
+   "data": "2026-12-24T16:27:10+00:00",
+   "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/clima/onda-de-calor-natal-2026/",
+   "short": true,
+   "views": 87,
+   "link": "https://www.youtube.com/shorts/KUKcQf2M3r4"
+  },
+  {
+   "id": "VfEf5kX-UXs",
+   "titulo": "Rio entra no nível máximo de calor pela 1ª vez: 42 °C, falta de luz e até quando vai",
+   "data": "2026-12-24T16:26:50+00:00",
+   "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/clima/onda-de-calor-natal-2026/",
+   "short": false,
+   "views": 0,
+   "link": "https://www.youtube.com/watch?v=VfEf5kX-UXs"
+  },
+  {
    "id": "-vD0We-7uSM",
    "titulo": "Os EUA vão atacar Cuba? O que se sabe",
    "data": "2026-12-23T23:11:36+00:00",
@@ -25,7 +43,7 @@
    "data": "2026-12-23T20:09:05+00:00",
    "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/clima/onda-de-calor-natal-2026/",
    "short": true,
-   "views": 903,
+   "views": 908,
    "link": "https://www.youtube.com/shorts/NBggy0S5RgE"
   },
   {
@@ -34,7 +52,7 @@
    "data": "2026-12-23T20:08:45+00:00",
    "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/clima/onda-de-calor-natal-2026/",
    "short": false,
-   "views": 9,
+   "views": 18,
    "link": "https://www.youtube.com/watch?v=3YGDl7sDXaw"
   },
   {
@@ -43,7 +61,7 @@
    "data": "2026-12-23T18:20:14+00:00",
    "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/trabalho/trabalhar-no-natal-e-ano-novo-direitos/",
    "short": true,
-   "views": 240,
+   "views": 234,
    "link": "https://www.youtube.com/shorts/LzY3RYIQgqM"
   },
   {
@@ -79,7 +97,7 @@
    "data": "2026-12-22T14:55:26+00:00",
    "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/economia/reforma-tributaria-adiada-marco-2027/",
    "short": true,
-   "views": 150,
+   "views": 151,
    "link": "https://www.youtube.com/shorts/XYBUepGubDs"
   },
   {
@@ -115,26 +133,8 @@
    "data": "2026-12-20T16:26:55+00:00",
    "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/mundo/eua-cuba-o-que-se-sabe/",
    "short": true,
-   "views": 1186,
+   "views": 1187,
    "link": "https://www.youtube.com/shorts/f1_vHinA030"
-  },
-  {
-   "id": "fiKqbOkDmfk",
-   "titulo": "EUA x Cuba: o que Trump disse, a resposta de Cuba e o que está confirmado até agora",
-   "data": "2026-12-20T16:26:34+00:00",
-   "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/mundo/eua-cuba-o-que-se-sabe/",
-   "short": false,
-   "views": 47531,
-   "link": "https://www.youtube.com/watch?v=fiKqbOkDmfk"
-  },
-  {
-   "id": "shXw8j6LgIk",
-   "titulo": "Alerta de tempestade em 3.245 cidades neste domingo",
-   "data": "2026-12-20T02:15:26+00:00",
-   "resumo": "O Inmet emitiu alerta amarelo de tempestade para este domingo (20) em 3.245 cidades de 15 estados e do Distrito Federal, com até 50 mm de chuva no dia, vento de 40 a 60 km/h e possibilidade de granizo. Veja onde vale o alerta, a previsão por região, o que continua na segunda-feir",
-   "short": true,
-   "views": 792,
-   "link": "https://www.youtube.com/shorts/shXw8j6LgIk"
   }
  ]
 }
