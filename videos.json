@@ -2,6 +2,24 @@
  "canal": "UCvRI6txYWs-RvxypZA0kVZQ",
  "videos": [
   {
+   "id": "W6LpWztOaL8",
+   "titulo": "Trump vai decidir em semanas se ataca Cuba",
+   "data": "2026-12-25T15:14:52+00:00",
+   "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/mundo/eua-cuba-o-que-se-sabe/",
+   "short": true,
+   "views": 224,
+   "link": "https://www.youtube.com/shorts/W6LpWztOaL8"
+  },
+  {
+   "id": "wmAWQV_WGYw",
+   "titulo": "Trump vai decidir em semanas se ataca Cuba: o que se sabe e o que disse o Brasil",
+   "data": "2026-12-25T15:14:30+00:00",
+   "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/mundo/eua-cuba-o-que-se-sabe/",
+   "short": false,
+   "views": 0,
+   "link": "https://www.youtube.com/watch?v=wmAWQV_WGYw"
+  },
+  {
    "id": "KUKcQf2M3r4",
    "titulo": "Rio no nível máximo de calor pela 1ª vez",
    "data": "2026-12-24T16:27:10+00:00",
@@ -117,24 +135,6 @@
    "short": true,
    "views": 1970,
    "link": "https://www.youtube.com/shorts/Dnwm4pBcx3o"
-  },
-  {
-   "id": "oxCwjQcI7EQ",
-   "titulo": "Ciclone antes do Natal: alerta de tempestade até terça e até 300 mm no RS; veja o que esperar",
-   "data": "2026-12-21T02:08:07+00:00",
-   "resumo": "Um ciclone extratropical se formou perto da costa do Sul a poucos dias do Natal. O Inmet mantém alerta amarelo de tempestade de domingo (20) a terça-feira (22), com até 50 mm de chuva por dia, vento de 40 a 60 km/h e granizo. Veja a previsão dia a dia, onde deve chover mais, o qu",
-   "short": false,
-   "views": 927,
-   "link": "https://www.youtube.com/watch?v=oxCwjQcI7EQ"
-  },
-  {
-   "id": "f1_vHinA030",
-   "titulo": "EUA x Cuba: o que se sabe até agora",
-   "data": "2026-12-20T16:26:55+00:00",
-   "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/mundo/eua-cuba-o-que-se-sabe/",
-   "short": true,
-   "views": 1189,
-   "link": "https://www.youtube.com/shorts/f1_vHinA030"
   }
  ]
 }
