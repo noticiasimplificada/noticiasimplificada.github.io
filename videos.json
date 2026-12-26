@@ -2,12 +2,21 @@
  "canal": "UCvRI6txYWs-RvxypZA0kVZQ",
  "videos": [
   {
+   "id": "nIb0PIrxRt0",
+   "titulo": "Bolívia prende dois juízes em caso com brasileiros suspeitos de PCC",
+   "data": "2026-12-26T14:17:58+00:00",
+   "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/mundo/juiza-boliviana-presa-pcc/",
+   "short": true,
+   "views": 40,
+   "link": "https://www.youtube.com/shorts/nIb0PIrxRt0"
+  },
+  {
    "id": "sS5K3BALCRI",
    "titulo": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
    "data": "2026-12-26T12:14:01+00:00",
    "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/brasil/incendio-lar-de-idosos-porto-belo/",
    "short": true,
-   "views": 380,
+   "views": 588,
    "link": "https://www.youtube.com/shorts/sS5K3BALCRI"
   },
   {
@@ -16,7 +25,7 @@
    "data": "2026-12-25T19:37:40+00:00",
    "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br",
    "short": true,
-   "views": 6886,
+   "views": 7165,
    "link": "https://www.youtube.com/shorts/pYaNJh6dCJg"
   },
   {
@@ -25,7 +34,7 @@
    "data": "2026-12-25T19:36:53+00:00",
    "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br",
    "short": false,
-   "views": 10419,
+   "views": 10666,
    "link": "https://www.youtube.com/watch?v=3msvSqIDBqM"
   },
   {
@@ -61,7 +70,7 @@
    "data": "2026-12-24T16:26:50+00:00",
    "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/clima/onda-de-calor-natal-2026/",
    "short": false,
-   "views": 68,
+   "views": 80,
    "link": "https://www.youtube.com/watch?v=VfEf5kX-UXs"
   },
   {
@@ -97,7 +106,7 @@
    "data": "2026-12-23T20:08:45+00:00",
    "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/clima/onda-de-calor-natal-2026/",
    "short": false,
-   "views": 96,
+   "views": 99,
    "link": "https://www.youtube.com/watch?v=3YGDl7sDXaw"
   },
   {
@@ -126,15 +135,6 @@
    "short": true,
    "views": 1023,
    "link": "https://www.youtube.com/shorts/r-HNQJxh8kc"
-  },
-  {
-   "id": "2YB3vlr_yGI",
-   "titulo": "INSS de dezembro: quem recebe antes do Natal e o calendário de 2027",
-   "data": "2026-12-22T22:48:35+00:00",
-   "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/economia/calendario-inss-2027/",
-   "short": false,
-   "views": 110,
-   "link": "https://www.youtube.com/watch?v=2YB3vlr_yGI"
   }
  ]
 }
