@@ -2,12 +2,21 @@
  "canal": "UCvRI6txYWs-RvxypZA0kVZQ",
  "videos": [
   {
+   "id": "sS5K3BALCRI",
+   "titulo": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
+   "data": "2026-12-26T12:14:01+00:00",
+   "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/brasil/incendio-lar-de-idosos-porto-belo/",
+   "short": true,
+   "views": 87,
+   "link": "https://www.youtube.com/shorts/sS5K3BALCRI"
+  },
+  {
    "id": "pYaNJh6dCJg",
    "titulo": "Nuvem prateleira transforma dia em noite em Torres (RS)",
    "data": "2026-12-25T19:37:40+00:00",
    "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br",
    "short": true,
-   "views": 6328,
+   "views": 6642,
    "link": "https://www.youtube.com/shorts/pYaNJh6dCJg"
   },
   {
@@ -16,7 +25,7 @@
    "data": "2026-12-25T19:36:53+00:00",
    "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br",
    "short": false,
-   "views": 9658,
+   "views": 10072,
    "link": "https://www.youtube.com/watch?v=3msvSqIDBqM"
   },
   {
@@ -43,7 +52,7 @@
    "data": "2026-12-24T16:27:10+00:00",
    "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/clima/onda-de-calor-natal-2026/",
    "short": true,
-   "views": 973,
+   "views": 1008,
    "link": "https://www.youtube.com/shorts/KUKcQf2M3r4"
   },
   {
@@ -52,7 +61,7 @@
    "data": "2026-12-24T16:26:50+00:00",
    "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/clima/onda-de-calor-natal-2026/",
    "short": false,
-   "views": 64,
+   "views": 68,
    "link": "https://www.youtube.com/watch?v=VfEf5kX-UXs"
   },
   {
@@ -126,15 +135,6 @@
    "short": false,
    "views": 110,
    "link": "https://www.youtube.com/watch?v=2YB3vlr_yGI"
-  },
-  {
-   "id": "XYBUepGubDs",
-   "titulo": "Reforma tributária adiada: o que muda",
-   "data": "2026-12-22T14:55:26+00:00",
-   "resumo": "📰 Para ler a matéria completa, acesse: https://noticiasimplificada.com.br/economia/reforma-tributaria-adiada-marco-2027/",
-   "short": true,
-   "views": 151,
-   "link": "https://www.youtube.com/shorts/XYBUepGubDs"
   }
  ]
 }
