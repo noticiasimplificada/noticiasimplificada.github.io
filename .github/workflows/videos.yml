@@ -1,8 +1,7 @@
 name: Atualizar vídeos da home
 
 on:
-  schedule:
-    - cron: "*/30 * * * *"
+  # Agendamento desligado em 28/12/2026: site antigo, substituído por noticiasimplificada.com.br
   workflow_dispatch:
 
 permissions:
